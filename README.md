@@ -140,6 +140,7 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 - [FigJam](https://www.figma.com/figjam/)
 - [Flowchart Fun](https://flowchart.fun/) - Generate flowcharts and diagrams from text [OSS]
 - [Grapher](https://grapherx.netlify.app/) - Flowchart tool [OSS]
+- [Hozo](https://github.com/unz47/hozo) - AWS diagram editor that writes CloudFormation, CDK and Terraform [OSS]
 - [Knotend](https://www.knotend.com/) - Keyboard-centric flowchart editor
 - [Lucidchart](https://www.lucidchart.com/)
 - [Mermaid Live](https://mermaid.live/) - Edit, preview and share mermaid charts/diagrams [OSS]
