@@ -189,6 +189,7 @@ Curators: Christopher, John and Moritz from [React Flow](https://reactflow.dev) 
 - [Polygonjs](https://github.com/polygonjs/polygonjs) - WebGL design tool [OSS]
 - [Protongraph](https://github.com/protongraph/protongraph) - Procedural content generation [OSS]
 - [Puredata](https://puredata.info/) - Visual programming language for multimedia [OSS]
+- [Ravelage](https://ravelage.app/) - Motion design tool driven by a node graph, in the browser
 - [Retrobatch](https://flyingmeat.com/retrobatch/) - Batch image processing for macOS
 - [VVVV](https://vvvv.org/) - Visual live-programming environment
 
